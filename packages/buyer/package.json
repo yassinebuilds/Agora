@@ -1,0 +1,14 @@
+{
+  "name": "@agora/buyer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/agent.ts",
+    "start": "tsx src/agent.ts"
+  },
+  "dependencies": {
+    "@agora/common": "*",
+    "dotenv": "^16.4.0"
+  }
+}

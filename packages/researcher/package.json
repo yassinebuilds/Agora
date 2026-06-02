@@ -1,0 +1,19 @@
+{
+  "name": "@agora/researcher",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "tsx src/server.ts"
+  },
+  "dependencies": {
+    "@agora/common": "*",
+    "@coinbase/x402": "^2.1.0",
+    "@x402/core": "^2.0.0",
+    "@x402/evm": "^2.0.0",
+    "@x402/express": "^2.0.0",
+    "dotenv": "^16.4.0",
+    "express": "^5.0.0"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "agora",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n registry,researcher,writer -c blue,green,magenta \"npm:dev:registry\" \"npm:dev:researcher\" \"npm:dev:writer\"",
+    "dev:registry": "npm run dev --workspace @agora/registry",
+    "dev:researcher": "npm run dev --workspace @agora/researcher",
+    "dev:writer": "npm run dev --workspace @agora/writer",
+    "dev:buyer": "npm run dev --workspace @agora/buyer",
+    "dev:dashboard": "npm run dev --workspace @agora/dashboard",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "lint": "eslint packages --ext .ts"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.0.0",
+    "concurrently": "^9.1.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
